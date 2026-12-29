@@ -1,8 +1,9 @@
-# <Nombre del proyecto>
+# Idiomas
 
-<Qué es, en una frase.>
+Vocabulario y gramática en cuatro calles: Andalucía, Londres, Río y París.
+
+Se usa en https://salvagzpr.github.io/idiomas/. Sin enlace personal solo muestra los conectores y la gramática.
 
 Para Claude: empezar por [CLAUDE.md](CLAUDE.md).
 
-<!-- Al crear un proyecto con esta plantilla: 1) leer CLAUDE.md de salvagzpr/ops; 2) completar lo que va entre < >;
-3) borrar los .md que no se usen, también del índice; 4) añadir la fila en docs/inventario.md de ops; 5) borrar este comentario. -->
+Tipografías con licencia SIL OFL (`letras/LICENCIAS.txt`). `qrcode.min.js`: qrcode-generator, de Kazuhiko Arase, licencia MIT.
