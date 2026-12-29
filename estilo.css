@@ -98,6 +98,7 @@ input,textarea,select{background:#fffdf7;color:#17181a;border:0;border-bottom:4p
 .falso s{color:#a3241c;font-size:17px;text-decoration-thickness:2px;margin-left:6px}
 /* Verbos: el horario de una parada */
 .parada,.parada[aria-expanded=true]{clip-path:none;padding:0;background:#1a1d24;color:#fff;border-left:0!important}.parada strong{display:inline-block;padding:12px 6px 8px 16px}.parada em{color:#ffd76b}.parada .horas{display:flex;flex-wrap:wrap;gap:2px;margin:0;background:#1a1d24;padding:0 2px 2px}.parada .horas i{flex:1 1 auto;background:#f8f3df;color:#1a1d24;font-style:normal;font-weight:700;padding:9px 12px;text-align:center}.parada>span:last-child{background:#fffdf6;color:#1a1d24;margin:0 2px 2px;padding:6px 14px 14px}
+.linea-t{display:block;width:calc(100% - 32px);margin:0 16px 10px;color:#fff}.ojo{border-left:5px solid var(--t);padding-left:10px}.funcion{scroll-margin-top:84px}.parada>.horas.tres{background:#1a1d24;padding:0 2px 2px;margin:0}.horas.tres i{flex:1 1 30%;padding:8px 6px;font-size:16px}.horas.tres small{display:block;font-weight:400;font-size:13px}
 /* Preposiciones: el desvío lleva la suya */
 .cruce mark{background:var(--t);color:#fff;padding:2px 10px;margin-left:2px}
 /* Expresiones: toldos de tienda */

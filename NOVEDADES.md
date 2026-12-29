@@ -1,5 +1,10 @@
 # Novedades
 
+## 29/12/2026 · Tiempos verbales y contenidos revisados
+- Nuevo apartado «Tiempos verbales»: cada tiempo en su línea, con su forma, su uso y un ejemplo.
+- «Comparar las cuatro lenguas»: cómo se dice «canté», «he cantado» o «cuando cante» en cada una.
+- Contenidos revisados con la RAE, el British Council, Larousse, Ciberdúvidas y otras fuentes; corregidas más de una docena de fichas.
+
 ## 29/12/2026 · Falsos amigos, verbos, preposiciones, expresiones y dictado
 - «Gramática» tiene seis apartados; los nuevos suman 337 fichas en los cuatro idiomas.
 - En «Practicar» se elige apartado, o «De todo un poco» para mezclarlos.

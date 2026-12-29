@@ -21,7 +21,8 @@ Aplicación para consultar, añadir y repasar el vocabulario de Salvador en espa
 - `docs/pendientes.md`: punto de retorno. Leerlo primero.
 - `docs/funcionamiento.md`: archivos, datos y sincronización.
 - `docs/diseno.md`: la idea de las cuatro calles.
-- `docs/gramatica.md`: conectores, reglas, falsos amigos, verbos, preposiciones, expresiones y dictado; cómo añadir más.
+- `docs/gramatica.md`: conectores, reglas, falsos amigos, tiempos verbales, verbos, preposiciones, expresiones y dictado; cómo añadir más.
+- `docs/revision-fuentes.md`: qué se ha contrastado, con qué fuente y qué falta.
 - `docs/decisiones.md`: decisiones y descartes, con su motivo.
 - `docs/aprendizajes.md`: errores resueltos, límites y trucos.
 - `docs/pruebas.md`: cómo probar antes de publicar.

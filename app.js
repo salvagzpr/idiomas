@@ -48,7 +48,7 @@ const street = () => {
 const welcome = () => `${Calle.plate(S.l, "Idiomas")}${paper(`<h2>${Datos.bad() ? "El enlace personal ya no vale" : "Falta conectar sus palabras"}</h2><p>Abra en este dispositivo su enlace personal, escanee el código desde otro ya conectado o pegue aquí el enlace. Los conectores y la gramática funcionan sin él.</p><form data-form="enlace"><label class="campo">Enlace personal<input name="t" autocomplete="off" autocapitalize="off" spellcheck="false"></label><div class="filab"><button class="boton">Conectar</button></div></form>`)}`;
 
 // PRACTICAR
-const MODES = { repaso: "Repaso de hoy", acepciones: "Acepciones", dictado: "Dictado", gramatica: "Conectores y reglas", fal: "Falsos amigos", ver: "Verbos", pre: "Preposiciones", fra: "Expresiones", mezcla: "De todo un poco", dificiles: "Lo que fallo" };
+const MODES = { repaso: "Repaso de hoy", acepciones: "Acepciones", dictado: "Dictado", gramatica: "Conectores y reglas", tie: "Tiempos verbales", fal: "Falsos amigos", ver: "Verbos", pre: "Preposiciones", fra: "Expresiones", mezcla: "De todo un poco", dificiles: "Lo que fallo" };
 const poolOf = { gramatica: () => Gram.items, dictado: () => S.dic, mezcla: () => [...S.all, ...Gram.items, ...Mat.items], dificiles: () => [...S.all, ...Gram.items, ...Mat.items, ...S.dic] };
 const pool = () => poolOf[S.mode]?.() ?? (Mat.NAMES[S.mode] ? Mat.items.filter(x => x.gram === S.mode) : S.all);
 const setup = () => {
@@ -56,7 +56,7 @@ const setup = () => {
   const today_ = d ? pl(d, "ficha por repasar", "fichas por repasar") + ". Después, nuevas." : "Hoy no toca repasar nada de esto: saldrán fichas nuevas.", mute = S.langs.filter(voiceless);
   const why = { dificiles: hard ? "Lo que más se le resiste, de cualquier apartado: " + hard + "." : "Aún no ha fallado nada en estos idiomas.", acepciones: "Los otros significados de una misma palabra.", dictado: mute.length ? "Este dispositivo no tiene voz para " + mute.map(l => Gram.NAMES[l]).join(", ") + ". Puede instalarla en los ajustes de texto a voz de Android." : "Oye una palabra o una frase suya y la escribe. " + today_, mezcla: "Vocabulario, gramática y expresiones, todo mezclado." }[S.mode] ?? today_;
   const chip = (k, v, t, on) => `<button data-${k}="${v}" aria-pressed="${on}">${t}</button>`, modes = a => `<div class="chapas">${a.map(v => chip("modo", v, MODES[v], S.mode === v)).join("")}</div>`;
-  site.innerHTML = paper(`<h1 class="titulo">Practicar</h1><div class="chapas">${LANGS.map(l => chip("con", l, NAME[l] + (due(l) ? " · " + due(l) : ""), S.langs.includes(l))).join("")}</div><h2>Mis palabras</h2>${modes(["repaso", "acepciones", "dictado"])}<h2>Gramática y uso</h2>${modes(["gramatica", "fal", "ver", "pre", "fra"])}<h2>Mezclado</h2>${modes(["mezcla", "dificiles"])}<p style="margin-top:16px">${why}</p><h2>Cuántas</h2><div class="chapas">${[10, 20, 30].map(v => chip("n", v, v, S.n === v)).join("")}${["repaso", "ver", "mezcla", "dificiles"].includes(S.mode) ? chip("escribir", 1, "Incluir escritura", S.write) : ""}</div><div class="filab"><button class="boton" data-empieza ${n ? "" : "disabled"}>${n ? "Empezar " + pl(n, "pregunta", "preguntas") : !S.all.length && !mine.length && S.langs.length ? "Falta conectar las palabras" : "Nada que practicar aquí"}</button></div>`);
+  site.innerHTML = paper(`<h1 class="titulo">Practicar</h1><div class="chapas">${LANGS.map(l => chip("con", l, NAME[l] + (due(l) ? " · " + due(l) : ""), S.langs.includes(l))).join("")}</div><h2>Mis palabras</h2>${modes(["repaso", "acepciones", "dictado"])}<h2>Gramática y uso</h2>${modes(["gramatica", "tie", "fal", "ver", "pre", "fra"])}<h2>Mezclado</h2>${modes(["mezcla", "dificiles"])}<p style="margin-top:16px">${why}</p><h2>Cuántas</h2><div class="chapas">${[10, 20, 30].map(v => chip("n", v, v, S.n === v)).join("")}${["repaso", "ver", "mezcla", "dificiles"].includes(S.mode) ? chip("escribir", 1, "Incluir escritura", S.write) : ""}</div><div class="filab"><button class="boton" data-empieza ${n ? "" : "disabled"}>${n ? "Empezar " + pl(n, "pregunta", "preguntas") : !S.all.length && !mine.length && S.langs.length ? "Falta conectar las palabras" : "Nada que practicar aquí"}</button></div>`);
 };
 const begin = list => { if (!list.length) return; S.quiz = { items: list.map(x => ({ id: x.l + "/" + x.k, tries: 0 })), i: 0, q: null, done: null, first: {}, only: S.mode === "acepciones" ? "ace" : null }; next(0); };
 const next = (by = 1) => {
@@ -101,6 +101,7 @@ const SECS = { con: "Conectores", reg: "Reglas", ...Mat.NAMES };
 // La ficha resuelta: se ve al desplegarla y después de cada respuesta
 const card = (x, brief) => {   // brief: dentro de su señal, sin repetir lo que ya se lee en ella
   const own = ` lang="${CODE[x.l]}"`, ex = t => h(t).replace(/\{(.*?)\}/, "<b>$1</b>"), line = x.x ? `<p class="ej"${own}>${ex(x.x)}</p>` : "", tr = x.xt ? `<p>${h(x.xt)}</p>` : "";
+  if (x.gram === "tie") return `${brief ? "" : `<p><b${own}>${h(x.w)}</b>: <span${own}>${h(x.forms)}</span></p>`}<p>${h(x.d)}</p>${line}${tr}${x.n ? `<p class="ojo">${h(x.n)}</p>` : ""}`;
   if (x.gram === "fal" && x.l === "es") return `<p><b>${h(x.w)}</b>: ${h(x.m)}.</p><p class="ej">${ex(x.x)}</p><p><b>${h(x.o)}</b>: ${h(x.om)}.</p><p class="ej">${ex(x.x2)}</p>`;
   if (x.gram === "fal") return `<p><b${own}>${h(x.w)}</b> significa ${h(x.m)}.</p>${line}${tr}<p>Para decir «${h(x.o)}»: <b${own}>${h(x.oi)}</b>.</p>`;
   if (x.gram === "ver") return `${brief ? "" : `<p${own}><b>${h(x.forms)}</b></p>`}${line}${tr}`;
@@ -109,6 +110,7 @@ const card = (x, brief) => {   // brief: dentro de su señal, sin repetir lo que
 };
 const INTRO = {
   con: "Lo más útil para enlazar ideas, ordenado por lo que hace cada conector.", reg: "Los tropiezos habituales, explicados en dos líneas y con ejercicios.",
+  tie: "Cada tiempo, situado en la línea del pasado al futuro: la raya vertical es ahora. Toque uno para ver cuándo se usa.",
   fal: "Se parecen a una palabra española y significan otra cosa. La tachada es la que engaña.", ver: "Las formas irregulares más usadas. Toque un verbo para verlo en una frase.",
   pre: "La preposición que pide cada verbo o adjetivo. Casi nunca coincide con la española.", fra: "Expresiones hechas y refranes. Toque una para ver qué quiere decir.",
 };
@@ -117,17 +119,19 @@ const sign = (x, i) => {
   const own = ` lang="${CODE[x.l]}"`, body = `<span hidden>${card(x, true)}</span>`, open = c => `<button class="senal ${c}" aria-expanded="false" data-senal>`;
   if (x.gram === "fal" && x.l === "es") return `${open("")}<strong>${h(x.w)}</strong> <em>o</em> <strong>${h(x.o)}</strong>${body}</button>`;
   if (x.gram === "fal") return `${open("falso")}<strong${own}>${h(x.w)}</strong> <s>${h(x.o)}</s>${body}</button>`;
+  if (x.gram === "tie") return `${open("parada")}<strong${own}>${h(x.w)}</strong>${Tiempos.line(x.g)}<span class="horas"${own}>${x.forms.split(" · ").map(f => `<i>${h(f)}</i>`).join("")}</span>${body}</button>`;
   if (x.gram === "ver") return `${open("parada")}<strong${own}>${h(x.w)}</strong> <em>${h(x.m)}</em><span class="horas"${own}>${x.forms.split(" · ").map(f => `<i>${h(f)}</i>`).join("")}</span>${body}</button>`;
   if (x.gram === "pre") { const m = /^(.*) (\S+)$/.exec(x.w); return `${open("cruce")}<strong${own}>${x.x.startsWith("{") || /^(Aller|Habiter)/.test(x.w) ? h(x.w) : `${h(m[1])} <mark>${h(m[2])}</mark>`}</strong> <em>${h(x.m)}</em>${body}</button>`; }
   return `${open("toldo t" + i % 3)}<strong${own}>${h(x.w)}</strong>${body}</button>`;
 };
 const grammar = () => {
   const l = S.l, k = S.sec, groups = {}; for (const c of Gram.conns(l)) (groups[c.f] ??= []).push(c);
-  site.innerHTML = paper(`<h1 class="titulo">Gramática y uso</h1><div class="chapas">${Object.entries(SECS).map(([v, t]) => `<button data-sec="${v}" aria-pressed="${k === v}">${v === "fal" && l === "es" ? "Se confunden" : t}</button>`).join("")}</div><p style="margin-top:16px">${(l === "es" && INTRO_ES[k]) || INTRO[k]}</p><div class="filab"><button class="boton" data-gramtest>Practicar ${Gram.NAMES[l]}</button></div>`) +
+  site.innerHTML = paper(`<h1 class="titulo">Gramática y uso</h1><div class="chapas">${Object.entries(SECS).map(([v, t]) => `<button data-sec="${v}" aria-pressed="${k === v}">${v === "fal" && l === "es" ? "Se confunden" : t}</button>`).join("")}</div><p style="margin-top:16px">${(l === "es" && INTRO_ES[k]) || INTRO[k]}</p><div class="filab"><button class="boton" data-gramtest>Practicar ${Gram.NAMES[l]}</button>${k === "tie" ? `<button class="raya" data-eq>Comparar las cuatro lenguas</button>` : ""}</div>`) +
     (k === "con" ? Object.entries(groups).map(([f, list]) => `<h2 class="funcion">${h(f)}</h2>${list.map(c => `<button class="senal" aria-expanded="false" data-senal><strong lang="${CODE[l]}">${h(c.w)}</strong> <em>${h(c.m)}</em><span hidden><i lang="${CODE[l]}">${h(c.x)}</i>${c.xt ? "<br>" + h(c.xt) : ""}${c.n ? "<br><b>" + h(c.n) + "</b>" : ""}</span></button>`).join("")}`).join("")
     : k === "reg" ? paper(`<h2>Repasos breves</h2>${Gram.reviews(l).map(r => `<details><summary>${h(r.t)}</summary><p>${h(r.r)}</p><ul>${r.e.map(e => `<li${/:/.test(e) ? "" : ` lang="${CODE[l]}"`}>${h(e)}</li>`).join("")}</ul><button class="boton" data-rep="${r.id}">Hacer ${r.items.length} ejercicios</button></details>`).join("")}`)
+    : k === "tie" ? ["Presente", "Pasado", "Futuro", "Condición"].map(z => `<h2 class="funcion">${z === "Condición" ? "Condición y deseo" : z}</h2>${Mat.list("tie", l).filter(x => x.zone === z).map(sign).join("")}`).join("") + `<h2 class="funcion" id="cuatro">Las cuatro lenguas</h2>${Tiempos.EQ.map(e => `<div class="senal parada"><strong>${h(e[0])}</strong> <em>${h(e[1])}</em><span class="horas tres">${["en", "pt", "fr"].map((c, i) => `<i lang="${CODE[c]}"><small lang="es">${NAME[c]}</small>${h(e[i + 2])}</i>`).join("")}</span></div>`).join("")}`
     : `<div style="margin-top:22px">${Mat.list(k, l).map(sign).join("")}</div>`) +
-    paper(`<p class="pie" style="color:inherit">Textos redactados para esta aplicación. Si algo le parece dudoso, contrástelo con una gramática o un diccionario.</p>`);
+    paper(`<p class="pie" style="color:inherit">Textos propios, revisados en diciembre de 2026. Los puntos dudosos se contrastaron con la RAE, el British Council, Merriam-Webster, Oxford, Larousse, la Académie française, Ciberdúvidas y el diccionario Aulete.</p>`);
 };
 
 // BUSCAR Y AÑADIR
@@ -200,6 +204,7 @@ document.addEventListener("click", e => {
   if (has("valia")) return valid();
   if (has("senal")) { const o = b.getAttribute("aria-expanded") === "true"; b.setAttribute("aria-expanded", !o); b.lastChild.hidden = o; return; }
   if (has("gramtest")) { S.view = "practicar"; const g = { con: Gram.items.filter(x => x.gram === "con"), reg: Gram.items.filter(x => x.gram === "rep") }[S.sec] ?? Mat.items.filter(x => x.gram === S.sec); return begin(Quiz.session(g, recOf, { langs: [S.l], n: 10, today: today() })); }
+  if (has("eq")) return $("cuatro").scrollIntoView({ behavior: "smooth" });
   if (has("sec")) { S.sec = d.sec; return grammar(); }
   if (has("rep")) { S.view = "practicar"; return begin(Gram.items.filter(x => x.l === S.l && x.id === d.rep)); }
   if (has("dic")) return lookup(d.dic || undefined);

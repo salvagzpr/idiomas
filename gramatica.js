@@ -9,7 +9,7 @@ const Gram = (() => {
         ["Not to mention", "por no hablar de", "The trip was long, not to mention expensive.", "El viaje fue largo, por no hablar de lo caro.", ""],
       ],
       "Contrastar": [
-        ["However", "sin embargo", "It was raining. However, we went out.", "Llovía. Sin embargo, salimos.", "Va entre punto y coma: no une dos frases como «but»."],
+        ["However", "sin embargo", "It was raining. However, we went out.", "Llovía. Sin embargo, salimos.", "Tras punto o punto y coma, y seguido de coma: no une dos frases como «but»."],
         ["Although", "aunque", "Although it was late, nobody left.", "Aunque era tarde, nadie se fue.", "Le sigue una frase con verbo."],
         ["Despite", "a pesar de", "Despite the rain, the match went on.", "A pesar de la lluvia, el partido siguió.", "Le sigue un nombre o -ing. Nunca «despite of»."],
         ["Whereas", "mientras que", "He loves the city, whereas she prefers the coast.", "A él le encanta la ciudad, mientras que ella prefiere la costa.", "Compara dos cosas; no indica tiempo."],
@@ -53,7 +53,7 @@ const Gram = (() => {
         ["Graças a", "gracias a", "Graças a você, deu tudo certo.", "Gracias a ti, todo salió bien.", ""],
       ],
       "Consecuencia": [
-        ["Portanto", "por lo tanto", "Está tudo pago; portanto, pode entrar.", "Está todo pagado; por lo tanto, puede entrar.", "«Entretanto» es un falso amigo: significa «sin embargo»."],
+        ["Portanto", "por lo tanto", "Está tudo pago; portanto, pode entrar.", "Está todo pagado; por lo tanto, puede entrar.", "«Entretanto» engaña: suele significar «sin embargo»."],
         ["Para que", "para que", "Fale devagar para que eu entenda.", "Hable despacio para que yo entienda.", "Con subjuntivo."],
         ["Por isso", "por eso", "Choveu muito, por isso ficamos em casa.", "Llovió mucho, por eso nos quedamos en casa.", ""],
       ],
@@ -82,7 +82,7 @@ const Gram = (() => {
       ],
       "Causa": [
         ["Puisque", "ya que", "Puisque tu es là, aide-moi.", "Ya que estás aquí, ayúdame.", "La causa ya es conocida."],
-        ["À cause de", "por culpa de", "Le train est en retard à cause de la neige.", "El tren llega con retraso por culpa de la nieve.", "Causa negativa."],
+        ["À cause de", "por culpa de", "Le train est en retard à cause de la neige.", "El tren llega con retraso por culpa de la nieve.", "Causa negativa o neutra. Si es positiva, «grâce à»."],
         ["Grâce à", "gracias a", "Grâce à toi, j'ai trouvé la rue.", "Gracias a ti, he encontrado la calle.", "Causa positiva."],
       ],
       "Consecuencia": [
@@ -98,7 +98,7 @@ const Gram = (() => {
       "Ordenar y concluir": [
         ["D'abord", "primero", "D'abord, on coupe les légumes.", "Primero se cortan las verduras.", ""],
         ["Dès que", "en cuanto", "Appelle-moi dès que tu arrives.", "Llámame en cuanto llegues.", "Con indicativo."],
-        ["Bref", "en resumen", "Bref, c'était une belle journée.", "En resumen, fue un buen día.", "Coloquial."],
+        ["Bref", "en resumen", "Bref, c'était une belle journée.", "En resumen, fue un buen día.", "Muy usado al hablar."],
       ],
     },
     es: {
@@ -134,7 +134,7 @@ const Gram = (() => {
   const REP = {
     en: [
       ["for-since", "For, since y ago", "«For» indica cuánto dura algo; «since», desde cuándo. Con ambos se usa el present perfect si la acción sigue. «Ago» sitúa algo terminado y va con pasado simple.", ["I have lived here for ten years.", "I have lived here since 2016.", "I moved here ten years ago."],
-        [["I have known her ___ 2019.", "since", ["for", "ago", "during"], "2019 es el punto de partida."], ["We have waited ___ two hours.", "for", ["since", "ago", "from"], "Dos horas es una duración."], ["They left an hour ___.", "ago", ["for", "since", "before"], "«Ago» va detrás del tiempo y con pasado simple."]]],
+        [["I have known her ___ 2019.", "since", ["for", "ago", "during"], "2019 es el punto de partida."], ["We have waited ___ two hours.", "for", ["since", "ago", "from"], "Dos horas es una duración."], ["They left an hour ___.", "ago", ["for", "since", "during"], "«Ago» va detrás del tiempo y con pasado simple."]]],
       ["make-do", "Make y do", "«Make» se usa para lo que se crea o se produce; «do», para tareas y actividades. Muchas combinaciones se aprenden de memoria.", ["make a mistake, make a decision, make a noise", "do the dishes, do homework, do a favour"],
         [["He always ___ the same mistake.", "makes", ["does", "has", "takes"], "«Make a mistake» es combinación fija."], ["Could you ___ me a favour?", "do", ["make", "have", "get"], "«Do somebody a favour»."], ["We need to ___ a decision today.", "make", ["do", "give", "put"], "«Make a decision»."]]],
       ["perfect-past", "Present perfect o pasado simple", "Con un momento terminado (yesterday, last year, in 2010) se usa el pasado simple. Con experiencias sin fecha, o si el periodo sigue abierto, el present perfect. El español peninsular engaña en este punto.", ["I saw him yesterday.", "I have seen that film twice."],
@@ -152,7 +152,7 @@ const Gram = (() => {
       ["contracciones", "Contracciones obligatorias", "Las preposiciones de, em y por se unen al artículo: do, da; no, na; pelo, pela. La preposición «a» con el artículo «a» da «à» (crase).", ["Moro no Rio. / Venho da praia.", "Passei pela ponte.", "Vou à feira."],
         [["O livro está ___ mesa.", "na", ["em a", "no", "da"], "em + a = na."], ["Venho ___ trabalho.", "do", ["de o", "no", "da"], "de + o = do."], ["Ela passou ___ parque.", "pelo", ["por o", "no o", "pela"], "por + o = pelo."]]],
       ["futuro-subj", "Futuro de subjuntivo", "Está vivo en portugués. Se usa tras quando, se, assim que o enquanto al hablar del futuro, donde el español pone presente.", ["Quando eu for ao Rio, te aviso.", "Se você quiser, vamos juntos."],
-        [["Quando você ___, me avise.", "chegar", ["chega", "chegue", "chegou"], "Futuro de subjuntivo de «chegar»."], ["Se ___ tempo, passo aí.", "tiver", ["tenho", "tenha", "tinha"], "Futuro de subjuntivo de «ter»."], ["Quando eu ___ rico, compro um barco.", "for", ["sou", "seja", "era"], "Futuro de subjuntivo de «ser»."]]],
+        [["Quando você ___, me avise.", "chegar", ["chega", "chegue", "chegou"], "Futuro de subjuntivo de «chegar»."], ["Se ___ tempo amanhã, passo aí.", "tiver", ["tenho", "tenha", "tinha"], "Futuro de subjuntivo de «ter»."], ["Quando eu ___ rico, compro um barco.", "for", ["sou", "seja", "era"], "Futuro de subjuntivo de «ser»."]]],
       ["ficar", "Ser, estar y ficar", "«Ficar» expresa cambio (quedarse, ponerse) y también la situación de los lugares, donde el español usa «estar».", ["O banco fica na esquina.", "Ela ficou triste."],
         [["Onde ___ a estação?", "fica", ["faz", "tem", "vai"], "Situación de un lugar: «ficar»."], ["Ele ___ nervoso quando ouviu a notícia.", "ficou", ["é", "ficar", "foi de"], "Cambio de estado: «ficar»."], ["Hoje eu ___ cansado.", "estou", ["sou", "tenho", "fico a"], "Estado pasajero: «estar»."]]],
       ["a-gente", "A gente", "En Brasil, «a gente» equivale a «nosotros» al hablar, pero el verbo va en tercera persona del singular.", ["A gente vai ao cinema.", "Nós vamos ao cinema."],
@@ -187,8 +187,8 @@ const Gram = (() => {
         [["No fue ayer, ___ anteayer.", "sino", ["si no", "sinó", "pero"], "Corrige una negación."], ["___ llueve, saldremos.", "Si no", ["Sino", "Sí no", "Sinó"], "Es una condición."], ["No solo canta, ___ que también baila.", "sino", ["si no", "pero", "mas"], "«No solo…, sino que también»."]]],
       ["porque", "Porqué, por qué, porque", "«Por qué» pregunta. «Porque» responde. «El porqué» es nombre. «Por que» equivale a «por el que».", ["¿Por qué lloras? Porque sí.", "No entiendo el porqué."],
         [["No sé ___ se fue.", "por qué", ["porque", "porqué", "por que"], "Pregunta indirecta."], ["Explicó el ___ de su marcha.", "porqué", ["por qué", "porque", "por que"], "Es un nombre: lleva artículo."], ["Se fue ___ tenía prisa.", "porque", ["por qué", "porqué", "por que"], "Introduce la causa."]]],
-      ["deber", "Deber y deber de", "«Deber» más infinitivo es obligación. «Deber de» es suposición; la norma culta también admite «deber» para suponer, pero no «deber de» para obligar.", ["Debes pagar la multa.", "Deben de ser las ocho."],
-        [["Es obligatorio: ___ firmar aquí.", "debe", ["debe de", "debe a", "debe que"], "Obligación, sin «de»."], ["No contesta: ___ estar dormido.", "debe de", ["debe a", "debe que", "debe en"], "Suposición."]]],
+      ["deber", "Deber y deber de", "«Deber» más infinitivo expresa sobre todo obligación, y también vale para suponer. «Deber de» expresa normalmente suposición; con sentido de obligación es mucho menos frecuente. Para no dudar: «debe» obliga y «debe de» supone.", ["Debes pagar la multa.", "Deben de ser las ocho."],
+        [["Es obligatorio: ___ firmar aquí.", "debe", ["debe a", "debe que", "debe por"], "Para la obligación, lo recomendable es «deber» sin «de»."], ["No contesta: ___ estar dormido.", "debe de", ["debe a", "debe que", "debe en"], "Suposición."]]],
       ["aun", "Aún y aun", "«Aún» equivale a «todavía». «Aun» equivale a «incluso».", ["Aún no ha llegado.", "Aun cansado, siguió."],
         [["___ no lo he leído.", "Aún", ["Aun", "Haun", "Áun"], "Equivale a «todavía»."], ["___ sin dinero, viajó mucho.", "Aun", ["Aún", "Áun", "Haun"], "Equivale a «incluso»."]]],
       ["haber", "Haber impersonal", "Cuando «haber» indica existencia va siempre en singular, aunque lo que sigue sea plural.", ["Había muchos coches.", "Hubo varios heridos."],

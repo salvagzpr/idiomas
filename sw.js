@@ -1,5 +1,5 @@
 // Uso sin conexión. Primero la red; si falla, la copia guardada. V debe coincidir con el ?v= de index.html.
-const V = 3, C = "idiomas-" + V, FIXED = ["./", "index.html", "manifest.json?v=" + V, "icono.svg?v=" + V, "icono-192.png?v=" + V, ...["texto-400", "texto-700", "azulejo", "londres", "rio", "paris"].map(f => "letras/" + f + ".woff2"), ...["estilo.css", "quiz.js", "gramatica.js", "material.js", "datos.js", "calle.js", "qrcode.min.js", "app.js"].map(f => f + "?v=" + V)];
+const V = 4, C = "idiomas-" + V, FIXED = ["./", "index.html", "manifest.json?v=" + V, "icono.svg?v=" + V, "icono-192.png?v=" + V, ...["texto-400", "texto-700", "azulejo", "londres", "rio", "paris"].map(f => "letras/" + f + ".woff2"), ...["estilo.css", "quiz.js", "gramatica.js", "tiempos.js", "material.js", "datos.js", "calle.js", "qrcode.min.js", "app.js"].map(f => f + "?v=" + V)];
 self.addEventListener("install", e => e.waitUntil(caches.open(C).then(c => c.addAll(FIXED)).then(() => self.skipWaiting())));
 self.addEventListener("activate", e => e.waitUntil(caches.keys().then(l => Promise.all(l.filter(k => k.startsWith("idiomas-") && k !== C).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener("fetch", e => {

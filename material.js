@@ -17,28 +17,28 @@ Assist|ayudar|asistir a un acto|attend|A nurse assisted the surgeon.|Una enferme
 Realize|darse cuenta|realizar|carry out|I did not realize it was so late.|No me di cuenta de que era tan tarde.
 Support|apoyar|soportar|bear|My family supports me.|Mi familia me apoya.
 Fabric|tela|fábrica|factory|This fabric is very soft.|Esta tela es muy suave.
-Sympathetic|comprensivo|simpático|friendly|The boss was sympathetic when I was ill.|El jefe fue comprensivo cuando estuve enfermo.
+Sympathetic|comprensivo|simpático|friendly|The boss was sympathetic when I was ill.|El jefe fue comprensivo cuando estuve enfermo. A veces se dice también de quien cae bien.
 Argument|discusión, riña|argumento de una película|plot|They had an argument about money.|Tuvieron una discusión por dinero.
 Lecture|conferencia, clase|lectura|reading|The lecture lasted two hours.|La conferencia duró dos horas.
 Pretend|fingir|pretender|intend|He pretended to be asleep.|Fingió estar dormido.
 Large|grande|largo|long|They live in a large house.|Viven en una casa grande.
 Billion|mil millones|billón|trillion|The project cost a billion euros.|El proyecto costó mil millones de euros.
 Advertisement|anuncio|advertencia|warning|I saw the advertisement in the paper.|Vi el anuncio en el periódico.
-Compromise|acuerdo en que todos ceden|compromiso|commitment|After hours of talks they reached a compromise.|Tras horas de conversación llegaron a un punto intermedio.
+Compromise|acuerdo en el que todos ceden|compromiso|commitment|After hours of talks they reached a compromise.|Tras horas de conversación llegaron a un punto intermedio.
 Deception|engaño|decepción|disappointment|The whole plan was based on deception.|Todo el plan se basaba en el engaño.
 Policy|política, norma|policía|police|It is company policy to reply within a day.|Es norma de la empresa contestar en un día.`),
     pt: T(`
-Esquisito|raro, extraño|exquisito|delicioso|Que barulho esquisito!|¡Qué ruido tan raro!
+Esquisito|raro, extraño|exquisito|delicioso|Que barulho esquisito!|¡Qué ruido tan raro! El sentido de «refinado» existe, pero es raro.
 Borracha|goma de borrar|borracha|bêbada|Me empresta a borracha?|¿Me prestas la goma?
 Polvo|pulpo|polvo|pó|Comemos polvo na praia.|Comimos pulpo en la playa.
 Vaso|maceta, jarrón|vaso|copo|O vaso de flores caiu da janela.|La maceta se cayó de la ventana.
 Copo|vaso|copo de nieve|floco|Quero um copo de água.|Quiero un vaso de agua.
-Apelido|apodo|apellido|sobrenome|O apelido dele é Beto.|Su apodo es Beto.
+Apelido|apodo|apellido|sobrenome|O apelido dele é Beto.|Su apodo es Beto. En Portugal, en cambio, es el apellido.
 Escritório|oficina, despacho|escritorio, mesa|escrivaninha|Trabalho num escritório no centro.|Trabajo en una oficina del centro.
 Oficina|taller|oficina|escritório|O carro está na oficina.|El coche está en el taller.
 Largo|ancho|largo|comprido|O rio é muito largo aqui.|El río es muy ancho aquí.
 Sobremesa|postre|charla tras la comida|conversa depois do almoço|De sobremesa, quero pudim.|De postre, quiero flan.
-Cachorro|perro|cachorro|filhote|O cachorro late muito.|El perro ladra mucho.
+Cachorro|perro|cachorro|filhote|O cachorro late muito.|El perro ladra mucho. Así en Brasil; en Portugal es la cría.
 Salsa|perejil|salsa|molho|Falta salsa no peixe.|Le falta perejil al pescado.
 Pegar|coger|pegar con cola|colar|Vou pegar o ônibus.|Voy a coger el autobús.
 Brincar|jugar, bromear|brincar|pular|As crianças brincam no parque.|Los niños juegan en el parque.
@@ -47,9 +47,9 @@ Cena|escena|cena|jantar|A última cena do filme é linda.|La última escena de l
 Acordar|despertarse|acordarse|lembrar|Eu acordo às sete.|Me despierto a las siete.
 Tirar|quitar, sacar|tirar a la basura|jogar fora|Pode tirar os sapatos.|Puede quitarse los zapatos.
 Engraçado|gracioso|engrasado|engordurado|Ele é muito engraçado.|Es muy gracioso.
-Balcão|mostrador|balcón|varanda|Pague no balcão, por favor.|Pague en el mostrador, por favor.
+Balcão|mostrador|balcón|varanda|Pague no balcão, por favor.|Pague en el mostrador, por favor. También puede ser un balcón, sobre todo en Portugal.
 Férias|vacaciones|ferias|feiras|Estou de férias em julho.|Estoy de vacaciones en julio.
-Embaraçada|avergonzada, incómoda|embarazada|grávida|Ela ficou embaraçada com a pergunta.|La pregunta la incomodó.`),
+Embaraçada|avergonzada, incómoda|embarazada|grávida|Ela ficou embaraçada com a pergunta.|La pregunta la incomodó. Popularmente también se dice de la embarazada, pero lo normal es «grávida».`),
     fr: T(`
 Entendre|oír|entender|comprendre|J'entends la mer.|Oigo el mar.
 Subir|sufrir, padecer|subir|monter|Il a subi une opération.|Ha sufrido una operación.
@@ -176,7 +176,7 @@ Caber|presente|quepo · cabes · cabe|Yo no {quepo} en este coche.|cabo,cabio|
 Satisfacer|pretérito|satisfice · satisfizo · satisficieron|La respuesta no {satisfizo} a nadie.|satisfació,satisfajo|Se conjuga como «hacer».
 Prever|pretérito|preví · previó · previeron|Nadie {previó} la sequía.|preveyó,previyó|Se conjuga como «ver», no como «proveer».
 Proveer|pretérito|proveí · proveyó · proveyeron|La cooperativa {proveyó} el grano.|provió,proveió|Se conjuga como «leer».
-Erguir|pretérito|erguí · irguió · irguieron|El caballo se {irguió} de golpe.|erguió,yerguió|En presente, «yergo» o «irgo».
+Erguir|pretérito|erguí · irguió · irguieron|El caballo se {irguió} de golpe.|erguió,yerguió|En presente, «yergo».
 Asir|presente|asgo · ases · ase|Yo {asgo} la cuerda con fuerza.|aso,asio|
 Bendecir|pretérito|bendije · bendijo · bendijeron|El párroco {bendijo} los campos.|bendició,bendeció|El futuro, en cambio, es regular: «bendecirá».
 Contradecir|pretérito|contradije · contradijo · contradijeron|Los datos {contradijeron} al experto.|contradecieron,contradijieron|
@@ -227,11 +227,11 @@ Sonhar com|soñar con|Sonhei {com} o mar.|em,de|Soñé con el mar.
 Esquecer-se de|olvidarse de|Não se esqueça {de} mim.|a,em|No te olvides de mí.
 Lembrar-se de|acordarse de|Você se lembra {do} Pedro?|ao,no|¿Te acuerdas de Pedro?
 Depender de|depender de|Isso depende {de} você.|em,a|Eso depende de ti.
-Parecido com|parecido a|Ele é parecido {com} o pai.|a,de|Se parece a su padre.
+Parecido com|parecido a|Ele é parecido {com} o pai.|em,de|Se parece a su padre. «Parecido a» también es correcto, pero mucho menos usado.
 Preocupar-se com|preocuparse por|Não se preocupe {com} isso.|a,em|No se preocupe por eso.
 Contar com|contar con|Pode contar {com} a gente.|em,de|Puede contar con nosotros.
 Desistir de|renunciar a|Ele desistiu {da} viagem.|à,na|Renunció al viaje.
-Começar a|empezar a|Começou {a} chover.|de,em|Ha empezado a llover.
+Começar a|empezar a|Começou {a} chover.|em,com|Ha empezado a llover. «Começar de» existe, pero es literario.
 Acabar de|acabar de|Acabei {de} chegar.|em,a|Acabo de llegar.
 Aprender a|aprender a|Ela aprendeu {a} nadar.|de,em|Aprendió a nadar.
 Insistir em|insistir en|Ele insistiu {em} pagar.|a,de|Insistió en pagar.
@@ -241,7 +241,7 @@ Viajar de|viajar en|Vamos viajar {de} trem.|a,por|Vamos a viajar en tren.`),
 Penser à|pensar en|Je pense {à} toi.|en,dans|Pienso en ti.
 Avoir besoin de|necesitar|J'ai besoin {de} toi.|à,en|Te necesito.
 S'intéresser à|interesarse por|Elle s'intéresse {à} l'histoire.|en,par|Se interesa por la historia.
-Commencer à|empezar a|Il commence {à} pleuvoir.|en,pour|Empieza a llover.
+Commencer à|empezar a|Il commence {à} pleuvoir.|en,pour|Empieza a llover. «Commencer de» es literario.
 Finir de|terminar de|J'ai fini {de} manger.|à,en|He terminado de comer.
 Téléphoner à|llamar por teléfono a|Il téléphone {à} sa mère.|de,en|Llama a su madre.
 Jouer à|jugar a|Ils jouent {au} football.|du,le|Juegan al fútbol. Deportes y juegos, con «à».
@@ -262,7 +262,7 @@ Décider de|decidir|Il a décidé {de} partir.|à,en|Ha decidido irse. Pero «se
 Aller en train|ir en tren|Elle y va {en} train.|avec,de|Va en tren.`),
     es: T(`
 Abogar por|defender|El informe aboga {por} reducir el consumo.|a,en|
-Adolecer de|tener un defecto|El texto adolece {de} falta de rigor.|en,con|No significa «carecer»: se adolece de un defecto.
+Adolecer de|tener un defecto|El texto adolece {de} incoherencia.|en,con|No significa «carecer»: se adolece de un defecto.
 Carecer de|no tener|El barrio carece {de} zonas verdes.|en,a|
 Constar de|estar formado por|El curso consta {de} tres módulos.|en,con|
 Consistir en|tratarse de|La prueba consiste {en} nadar cien metros.|de,a|
@@ -279,7 +279,7 @@ Eximir de|librar de|Lo eximieron {del} pago.|al,en el|
 Versar sobre|tratar de|La charla versó {sobre} el arbolado.|a,en|
 Abstenerse de|privarse de|Se abstuvo {de} opinar.|a,en|
 Inmiscuirse en|entrometerse en|No te inmiscuyas {en} sus asuntos.|a,de|
-En relación con|sobre|{En relación con} su carta, le comunico lo siguiente.|En relación a,Con relación con|También vale «con relación a». «En relación a» mezcla las dos.`),
+En relación con|sobre|{En relación con} su carta, le comunico lo siguiente.|En relación de,Con relación con|También vale «con relación a». «En relación a», cruce de ambas, está muy extendido y la RAE no lo censura.`),
   };
   // EXPRESIONES: expresión | equivalencia | al pie de la letra o nota | ejemplo
   const FRA = {
@@ -318,7 +318,7 @@ Quem não tem cão caça com gato|a falta de pan, buenas son tortas|quien no tie
 Chover no molhado|repetir lo que ya se sabe|llover en lo mojado|Falar disso de novo é chover no molhado.
 Água mole em pedra dura, tanto bate até que fura|la constancia todo lo logra|agua blanda en piedra dura, tanto golpea que agujerea|Continue: água mole em pedra dura, tanto bate até que fura.
 Cada macaco no seu galho|zapatero, a tus zapatos|cada mono en su rama|Não se meta: cada macaco no seu galho.
-De mão beijada|regalado, sin esfuerzo|de mano besada|Ganhou o emprego de mão beijada.
+De mão beijada|gratis, sin esfuerzo|de mano besada|Ganhou o emprego de mão beijada.
 Estar com a faca e o queijo na mão|tener la sartén por el mango|tener el cuchillo y el queso en la mano|Decida você, que está com a faca e o queijo na mão.
 Procurar pelo em ovo|buscarle tres pies al gato|buscar pelo en un huevo|Está tudo certo, não procure pelo em ovo.
 Bater papo|charlar|golpear charla|Ficamos batendo papo até tarde.
@@ -331,7 +331,7 @@ Avoir le cafard|estar de bajón|tener la cucaracha|J'ai le cafard quand il pleut
 Coûter les yeux de la tête|costar un ojo de la cara|costar los ojos de la cabeza|Ce sac coûte les yeux de la tête.
 Il pleut des cordes|llueve a cántaros|llueven cuerdas|Prends un manteau, il pleut des cordes.
 Tomber dans les pommes|desmayarse|caer en las manzanas|Elle est tombée dans les pommes.
-Avoir un chat dans la gorge|tener carraspera|tener un gato en la garganta|Pardon, j'ai un chat dans la gorge.
+Avoir un chat dans la gorge|tener carraspera, estar ronco|tener un gato en la garganta|Pardon, j'ai un chat dans la gorge.
 Donner sa langue au chat|darse por vencido en una adivinanza|dar la lengua al gato|Je ne sais pas, je donne ma langue au chat.
 Raconter des salades|contar mentiras|contar ensaladas|Arrête de raconter des salades !
 Ce n'est pas la mer à boire|no es tan difícil|no es beberse el mar|Dix pages, ce n'est pas la mer à boire.
@@ -347,7 +347,7 @@ Casser les pieds|dar la lata|romper los pies|Tu me casses les pieds !
 Appeler un chat un chat|llamar al pan, pan y al vino, vino|llamar gato a un gato|Il faut appeler un chat un chat.
 Chercher midi à quatorze heures|complicar lo sencillo|buscar el mediodía a las dos de la tarde|C'est simple, ne cherche pas midi à quatorze heures.`),
     es: T(`
-No dar puntada sin hilo|obrar siempre con un interés detrás||Nos invitó a comer, pero no da puntada sin hilo.
+No dar puntada sin hilo|obrar siempre calculando el propio beneficio||Nos invitó a comer, pero no da puntada sin hilo.
 A la chita callando|con disimulo||A la chita callando, se quedó con el negocio.
 De Pascuas a Ramos|muy de tarde en tarde||Viene al pueblo de Pascuas a Ramos.
 Poner una pica en Flandes|lograr algo muy difícil|La pica era el arma de los tercios.|Conseguir esa ayuda fue poner una pica en Flandes.
@@ -359,20 +359,21 @@ Tener muchas ínfulas|darse mucha importancia|Las ínfulas eran cintas que adorn
 Quedarse a la luna de Valencia|no conseguir lo que se esperaba||No quedaban entradas y nos quedamos a la luna de Valencia.
 A río revuelto, ganancia de pescadores|hay quien se aprovecha del desorden||Con la crisis compró barato: a río revuelto, ganancia de pescadores.
 En casa del herrero, cuchillo de palo|falta algo justo donde menos debería||Es fontanero y le gotea el grifo: en casa del herrero, cuchillo de palo.
-Nadar y guardar la ropa|sacar ventaja sin arriesgarse||No se define: quiere nadar y guardar la ropa.
+Nadar y guardar la ropa|emprender algo con cautela, sin arriesgarlo todo||No se define: quiere nadar y guardar la ropa.
 Salir por peteneras|contestar algo que no viene a cuento|La petenera es un cante flamenco.|Le hablé del presupuesto y salió por peteneras.
 Tomar las de Villadiego|marcharse de repente, huir||Vio llegar la factura y tomó las de Villadiego.
 Ser más papista que el papa|defender algo con más celo que el interesado||Ni el autor se ha quejado; no seas más papista que el papa.
 Verle las orejas al lobo|advertir un peligro cercano||Dejó de fumar cuando le vio las orejas al lobo.
 Dorar la píldora|suavizar una mala noticia|Los boticarios doraban las píldoras amargas.|No me dores la píldora y dime qué ha pasado.
-Echar las campanas al vuelo|alegrarse antes de tiempo||Falta la firma, no eches las campanas al vuelo.
+Echar las campanas al vuelo|celebrar algo con júbilo|Suele usarse para pedir que no se celebre antes de tiempo.|Falta la firma, no eches las campanas al vuelo.
 Quien mucho abarca poco aprieta|emprender demasiado lleva a hacerlo mal||Lleva cinco proyectos, y quien mucho abarca poco aprieta.`),
   };
 
-  const Q = typeof Quiz === "undefined" ? require("./quiz.js") : Quiz, GAP = Q.GAP;
-  const NAMES = { fal: "Falsos amigos", ver: "Verbos", pre: "Preposiciones", fra: "Expresiones" }, PREFIX = { fal: "f:", ver: "v:", pre: "p:", fra: "x:" };
-  const SRC = { fal: FAL, ver: VER, pre: PRE, fra: FRA }, plain = s => s.replace(/[{}]/g, ""), mark = s => /\{(.*?)\}/.exec(s)?.[1] ?? "";
+  const TI = typeof Tiempos === "undefined" ? require("./tiempos.js") : Tiempos, Q = typeof Quiz === "undefined" ? require("./quiz.js") : Quiz, GAP = Q.GAP;
+  const NAMES = { tie: "Tiempos verbales", fal: "Falsos amigos", ver: "Verbos", pre: "Preposiciones", fra: "Expresiones" }, PREFIX = { tie: "t:", fal: "f:", ver: "v:", pre: "p:", fra: "x:" };
+  const SRC = { tie: TI.DATA, fal: FAL, ver: VER, pre: PRE, fra: FRA }, plain = s => s.replace(/[{}]/g, ""), mark = s => /\{(.*?)\}/.exec(s)?.[1] ?? "";
   const build = {
+    tie: (l, r) => ({ m: r[3].split(" · ")[0], zone: r[1], g: r[2], forms: r[3], d: r[4], x: r[5], no: (r[6] ?? "").split(",").filter(Boolean), xt: r[7] ?? "", n: r[8] ?? "" }),
     fal: (l, r) => l === "es" ? { m: r[1], o: r[2], om: r[3], x: r[4], x2: r[5] } : { m: r[1], o: r[2], oi: r[3], x: r[4], xt: r[5] },
     ver: (l, r) => ({ m: r[1], forms: r[2], x: r[3], no: r[4].split(","), xt: r[5] }), pre: (l, r) => ({ m: r[1], x: r[2], no: r[3].split(","), xt: r[4] }), fra: (l, r) => ({ m: r[1], lit: r[2], x: r[3] }),
   };
@@ -384,6 +385,8 @@ Quien mucho abarca poco aprieta|emprender demasiado lleva a hacerlo mal||Lleva c
     const q = { type: x.gram, l: x.l, k: x.k, w: x.w }, pick = (ok, no) => { q.options = shuffle([ok, ...no], rnd); q.right = q.options.indexOf(ok); return q; };
     const others = (f, avoid, n) => { const out = []; for (const y of shuffle(items.filter(y => y.gram === x.gram && y.l === x.l && y.k !== x.k), rnd)) { const t = f(y); if (out.length < n && ![...avoid, ...out].some(z => Q.alike(z, t))) out.push(t); } return out; };
     const gap = (s = x.x) => { q.form = mark(s); q.text = s.replace(/\{.*?\}/, GAP); };
+    if (x.gram === "tie" && x.l === "es") { q.kind = "¿En qué tiempo está el verbo entre comillas?"; q.text = x.x.replace(/\{(.*?)\}/, "«$1»"); const no = shuffle(items.filter(y => y.gram === "tie" && y.l === "es" && y.k !== x.k), rnd).slice(0, 3).map(y => y.w); return pick(x.w, no); }
+    if (x.gram === "tie") { gap(); q.kind = "¿Qué forma falta?"; q.clue = x.xt; return pick(q.form, x.no); }
     if (x.gram === "fal" && x.l === "es") { const second = rnd() < 0.5; gap(second ? x.x2 : x.x); q.kind = "¿Cuál de las dos es?"; return pick(q.form, [mark(second ? x.x : x.x2)]); }
     if (x.gram === "fal") {
       if (rnd() < 0.6) { q.kind = "Falso amigo: ¿qué significa?"; q.plate = true; q.es = true; q.text = x.x; return pick(up(x.m), [up(x.o), ...others(y => up(y.m), [x.m, x.o], 2)]); }
