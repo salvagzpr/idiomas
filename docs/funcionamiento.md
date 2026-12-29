@@ -7,6 +7,7 @@
 | `datos.js` | Copia local, cola de pendientes, enlace personal y sincronización |
 | `quiz.js` | Motor de preguntas y repaso espaciado |
 | `gramatica.js` | Conectores y reglas |
+| `tiempos.js` | Tiempos verbales, su línea y las equivalencias |
 | `material.js` | Falsos amigos, verbos, preposiciones y expresiones |
 | `calle.js` | Fondos y placas en SVG, con luz según la hora |
 | `sw.js` | Uso sin conexión |

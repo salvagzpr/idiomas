@@ -11,5 +11,5 @@ Idea: un callejero. Se aprende leyendo rótulos por la calle, así que cada pala
 
 - Cambiar de idioma dobla la esquina, con giro en perspectiva. Se anula si el móvil pide menos movimiento.
 - La luz de la pared cambia con la hora.
-- Respuestas: puertas numeradas. Conectores y preposiciones: señales de dirección. Falsos amigos: señal roja con la palabra que engaña tachada. Verbos: horario de parada. Expresiones: toldos de tienda. Progreso: edificios con ventanas que se encienden.
+- Respuestas: puertas numeradas. Conectores y preposiciones: señales de dirección. Falsos amigos: señal roja con la palabra que engaña tachada. Verbos: horario de parada. Expresiones: toldos de tienda. Tiempos verbales: panel de parada con su línea del tiempo. Progreso: edificios con ventanas que se encienden.
 - Los recortes de los carteles se miden en píxeles, no en porcentaje: con porcentaje, los carteles largos se deforman.
