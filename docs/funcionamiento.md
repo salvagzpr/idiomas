@@ -19,5 +19,8 @@
 - Llega en `#enlace=`, se guarda en el dispositivo y se borra de la barra de direcciones. Contiene la dirección del script y la clave.
 - Otro dispositivo se conecta con el QR de «Progreso».
 
+## Entrada desde el widget
+- `?ir=buscar&l=en` abre el buscador en ese idioma. La dirección no lleva ningún dato personal.
+
 ## Repaso
 - Acertar sube de nivel y aleja la siguiente vez; fallar la devuelve al principio y la repite al final de la tanda. Dominada: cuatro aciertos en días distintos.
