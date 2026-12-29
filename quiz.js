@@ -52,7 +52,7 @@ const Quiz = (() => {
   const hide = (text, w) => { for (let k = 0, f; k < 4 && (f = formIn(text, w, 0.7)); k++) text = text.slice(0, f.i) + GAP + text.slice(f.i + f.n); return text; };
 
   // PREGUNTAS
-  const TYPES = { sig: "Significado", def: "De la definición a la palabra", tra: "Traducción", hue: "Completar el ejemplo", ace: "Otras acepciones", edef: "Escribir desde la definición", etra: "Escribir desde la traducción", ehue: "Escribir en el ejemplo", con: "Conectores", reg: "Reglas de gramática" };
+  const TYPES = { sig: "Significado", def: "De la definición a la palabra", tra: "Traducción", hue: "Completar el ejemplo", ace: "Otras acepciones", edef: "Escribir desde la definición", etra: "Escribir desde la traducción", ehue: "Escribir en el ejemplo", con: "Conectores", reg: "Reglas de gramática", fal: "Falsos amigos", ver: "Verbos", pre: "Preposiciones", fra: "Expresiones", dic: "Dictado" };
   const isWriting = q => q.type[0] === "e";
   const rivals = (all, x, text, ok, rnd) => {
     const out = [], used = [text(x)];
@@ -106,12 +106,28 @@ const Quiz = (() => {
 
   // CORRECCIÓN de lo escrito: 2 bien, 1 casi (una letra), 0 mal
   const distance = (a, b) => { let p = Array.from({ length: b.length + 1 }, (_, i) => i); for (let i = 1; i <= a.length; i++) { const c = [i]; for (let j = 1; j <= b.length; j++) c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] !== b[j - 1])); p = c; } return p[b.length]; };
+  // Dictado de una frase: se comparan las palabras en orden, sin contar mayúsculas ni puntuación
+  const tokens = s => norm(s).replace(/['-]/g, " ").match(/[\p{L}\p{N}]+/gu) ?? [];
+  const dictation = (q, text) => {
+    const a = tokens(q.form), b = tokens(text), t = Array.from({ length: a.length + 1 }, () => Array(b.length + 1).fill(0));
+    for (let i = a.length - 1; i >= 0; i--) for (let j = b.length - 1; j >= 0; j--) t[i][j] = a[i] === b[j] ? 1 + t[i + 1][j + 1] : Math.max(t[i + 1][j], t[i][j + 1]);
+    const miss = []; for (let i = 0, j = 0; i < a.length;) if (j < b.length && a[i] === b[j]) { i++; j++; } else if (j < b.length && t[i][j + 1] > t[i + 1][j]) j++; else miss.push(a[i++]);
+    const extra = b.length - (a.length - miss.length);
+    if (!miss.length && !extra) return { score: 2 };
+    const note = miss.length ? "Falla en: " + miss.join(", ") + "." : "Sobra alguna palabra.";
+    return { score: (miss.length + Math.max(0, extra - miss.length)) / a.length <= 0.25 ? 1 : 0, note };
+  };
+  const spoken = (x, src, { level = 0, rnd = Math.random } = {}) => {
+    const n = tokens(src.x).length, frase = n >= 3 && n <= 12 && rnd() < (level ? 0.65 : 0.35), form = frase ? src.x : src.w;
+    return { type: "dic", l: x.l, k: x.k, w: src.w, form, frase, accept: [form], hint: frase ? "Escriba la frase" : "Escriba la palabra", kind: frase ? "Dictado: una frase" : "Dictado: una palabra", clue2: src.d ? tidy(hide(src.d, src.w)) : "" };
+  };
   const grade = (q, text) => {
     const raw = s => String(s).normalize("NFC").toLowerCase().replace(/[’]/g, "'").replace(/\s+/g, " ").trim(), t = raw(text);
     if (!t) return { score: 0 };
     if (q.accept.some(a => raw(a) === t)) return { score: 2 };
     if (q.accept.some(a => norm(a) === norm(t))) return { score: 2, note: "Atención a las tildes." };
-    if (q.accept.some(a => a.length >= 5 && distance(norm(a), norm(t)) === 1)) return { score: 1, note: "Casi: falla una letra." };
+    if (q.frase) return dictation(q, text);
+    if (!q.strict && q.accept.some(a => a.length >= 5 && distance(norm(a), norm(t)) === 1)) return { score: 1, note: "Casi: falla una letra." };
     return { score: 0 };
   };
 
@@ -145,6 +161,6 @@ const Quiz = (() => {
     if (pick.length < n) pick.push(...shuffle(seen.filter(x => !pick.includes(x)), rnd).sort((a, b) => recOf(a)[1] - recOf(b)[1]).slice(0, n - pick.length));
     return shuffle(pick, rnd);
   };
-  return { norm, keyOf, tidy, word, sensesOf, alike, formIn, hide, make, ask, can, grade, next, stateOf, isHard, hardness, session, dayOf, isoOf, isWriting, TYPES, MASTER, WAIT, GAP };
+  return { norm, keyOf, tidy, word, sensesOf, alike, formIn, hide, make, ask, can, grade, spoken, next, stateOf, isHard, hardness, session, dayOf, isoOf, isWriting, TYPES, MASTER, WAIT, GAP };
 })();
 if (typeof module !== "undefined") module.exports = Quiz;
