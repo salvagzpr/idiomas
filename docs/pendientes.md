@@ -1,10 +1,14 @@
-# Pendientes (punto de retorno)
+# Pendientes
 
-Actualizado el <fecha>.
+Estado a 29/12/2026: primera versión publicada.
 
-## Siguiente paso
-- [ ] <Lo primero que hay que hacer al retomar.>
+## Por hacer
+- Salvador: conectar el móvil con el código QR de «Progreso» > «Conectar otro dispositivo» y confirmar que todo se ve bien.
+- Contrastar con una gramática las reglas que Salvador ponga en duda: los textos los ha escrito Claude.
 
-## Por decidir (Salvador)
-
-## Por comprobar
+## Ideas sin aprobar
+- Verbos: tiempos irregulares más usados, por idioma.
+- Falsos amigos entre español, portugués y francés.
+- Preposiciones y verbos con preposición fija.
+- Dictado: oír la palabra y escribirla.
+- Expresiones hechas y refranes con su equivalente.
