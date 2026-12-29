@@ -194,7 +194,10 @@ site.addEventListener("touchend", e => { if (!tx || S.view !== "calle") return; 
 
 // ARRANQUE
 const style = document.createElement("style"); style.textContent = Calle.css(); document.head.append(style);
-Datos.fromUrl(); load(); scene(S.l); draw();
+Datos.fromUrl(); load();
+// El widget abre aquí el buscador: ?ir=buscar&l=en
+{ const q = new URLSearchParams(location.search), l = q.get("l"); if (LANGS.includes(l)) S.l = l; if (q.get("ir") === "buscar") S.view = "buscar"; if (q.has("ir") || q.has("l")) history.replaceState(null, "", location.pathname); }
+scene(S.l); draw();
 Datos.onchange = () => { load(); if (S.view === "progreso" || (S.view === "calle" && !site.querySelector(".linea"))) { S.street = {}; draw(); } else if (S.view === "practicar" && !S.quiz) draw(); };
 if (Datos.linked()) Datos.sync();
 document.addEventListener("visibilitychange", () => { if (document.hidden) { if (Datos.pending() && Datos.linked()) Datos.sync(false); } else { if (Datos.linked() && Date.now() - Datos.at > 18e5) Datos.sync(); $("escena").className = Calle.light(); } });
