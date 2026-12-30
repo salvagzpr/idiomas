@@ -1,5 +1,9 @@
 # Novedades
 
+## 30/12/2026 · Apertura inmediata
+- Se abre al instante con lo guardado en el móvil, también con mala cobertura.
+- Los cambios nuevos se descargan por detrás y se ven en la siguiente apertura.
+
 ## 29/12/2026 · Tiempos verbales y contenidos revisados
 - Nuevo apartado «Tiempos verbales»: cada tiempo en su línea, con su forma, su uso y un ejemplo.
 - «Comparar las cuatro lenguas»: cómo se dice «canté», «he cantado» o «cuando cante» en cada una.
